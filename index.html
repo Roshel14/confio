@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confio Delivery - Tu delivery de confianza</title>
+    <!-- Favicon de motocicleta (Remix Icon) -->
+<link rel="shortcut icon" href="android-chrome-512x512.png" type="image/x-icon">    <!-- Iconos (Usamos una librería ligera para el menú y WhatsApp) -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <!-- Remix Icon para iconos de moto de entrega -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <!-- Logo -->
+                <a href="#" class="logo">
+                    <i class="ri-motorbike-fill"></i> Confio<span>Delivery</span>
+                </a>
+
+                <!-- Checkbox para Menú Móvil (Lógica CSS pura) -->
+                <input type="checkbox" id="menu-toggle">
+                
+                <!-- Icono de Hamburguesa (Visible solo en móvil) -->
+                <label for="menu-toggle" class="menu-icon">
+                    <i class="fas fa-bars"></i>
+                </label>
+
+                <!-- Menú de Navegación -->
+                <ul class="nav-menu">
+                    <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                    <li><a href="https://wa.me/51989366891" class="btn-header">Realiza tu pedido</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <h1>Llega seguro.<br>Llega a tiempo.</h1>
+            <p>Confio Delivery: Tu delivery de confianza para documentos, paquetería e-commerce y logística urbana en la ciudad de Huanuco.</p>
+            
+            <!-- Barra de Rastreo Responsive -->
+   
+         
+                <a href="https://wa.me/51989366891" class="btn-header">Realiza tu pedido</a>
+        
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios">
+        <div class="container">
+            <h2 class="section-title">Nuestras Soluciones</h2>
+            <div class="services-grid">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-motorcycle"></i></div>
+                    <h3>Envío Express</h3>
+                    <p>Recolección y entrega rápida. Ideal para llaves, documentos y urgencias en la ciudad.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-box-open"></i></div>
+                    <h3>E-commerce</h3>
+                    <p>Logística para tiendas online. Entregas el mismo día y gestión de pago contra entrega.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-building"></i></div>
+                    <h3>Corporativo</h3>
+                    <p>Mensajería empresarial programada. Facturación mensual y control de envíos.</p>
+                </div>
+                     <div class="card">
+                    <div class="card-icon"><i class="fas fa-motorcycle"></i></div>
+                    <h3>Entrega de comida y/o bebidas</h3>
+                    <p>Recojo y entrega rápida. Ideal para comidas, bebidas y urgencias en la ciudad de Huanuco.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Confianza -->
+    <section class="trust-banner">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <h3>+5k</h3>
+                    <p>Entregas Exitosas</p>
+                </div>
+                <div class="trust-item">
+                    <h3>100%</h3>
+                    <p>Seguridad</p>
+                </div>
+                <div class="trust-item">
+                    <h3>24/7</h3>
+                    <p>Atencion y/o Soporte</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4><i class="fas fa-motorcycle"></i> Confio Delivery</h4>
+                    <p>Conectamos tu negocio con tus clientes de forma rápida, segura y transparente.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Menú</h4>
+                    <ul>
+                        <li><a href="#">Rastrear Envío</a></li>
+                        <li><a href="#">Cotizar</a></li>
+                        <li><a href="#">Área de Cobertura</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +51 938 644 641</li>
+                        <li><i class="fas fa-envelope"></i> hola@confiodelivery.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Huanuco, Perú</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Confio Delivery. Tu delivery de confianza.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón Flotante de WhatsApp -->
+    <a href="https://wa.me/51989366891" class="btn-whatsapp" target="_blank" title="Escríbenos por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+</body>
+<script src="menu.js"></script>
+</html>
